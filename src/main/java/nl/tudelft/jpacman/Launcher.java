@@ -184,6 +184,7 @@ public class Launcher {
         makeGame();
         PacManUiBuilder builder = new PacManUiBuilder().withDefaultButtons();
         addSinglePlayerKeys(builder);
+        builder.withScoreFormatter(player -> String.format("Team 7 Score: %d", player.getScore()));
         pacManUI = builder.build(getGame());
         pacManUI.start();
     }
