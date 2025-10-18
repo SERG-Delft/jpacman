@@ -68,7 +68,7 @@ public class PacManUI extends JFrame {
     public PacManUI(final Game game, final Map<String, Action> buttons,
                     final Map<Integer, Action> keyMappings,
                     ScoreFormatter scoreFormatter) {
-        super("JPacman");
+        super("JPacman — Team 7");
         assert game != null;
         assert buttons != null;
         assert keyMappings != null;
